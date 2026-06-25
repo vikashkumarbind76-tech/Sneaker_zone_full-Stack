@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Browser-level security headers (those settable via <meta>). Transport headers (HSTS, X-Frame-Options, X-Content-Type-Options) are emitted by Lovable's edge over HTTPS. -->
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; img-src 'self' data: blob: https:; font-src 'self' https://fonts.gstatic.com data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://checkout.razorpay.com https://*.razorpay.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://*.razorpay.com https://lumberjack.razorpay.com; frame-src https://*.razorpay.com https://api.razorpay.com; form-action 'self' https://*.razorpay.com; upgrade-insecure-requests" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="image" href="/src/assets/hero-sneakers.jpg" fetchpriority="high" />
+    <title>Sneaker Zone — Authentic Sneakers & Streetwear Online</title>
+    <meta name="google-site-verification" content="hjUuTp7vpQihllUq1tJPyO4XjQP5dXVe7DAvoP7-Pbg" />
+    <meta name="description" content="Shop authentic sneakers and streetwear online at Sneaker Zone. The latest drops and classic styles from top brands, delivered to your door." />
+    <meta name="author" content="Sneaker Zone" />
+    <meta name="keywords" content="sneakers, streetwear, shoes, apparel, fashion, Sneaker Zone, online sneaker store, authentic kicks" />
+
+    <meta property="og:title" content="Sneaker Zone | Authentic Sneakers & Streetwear Online" />
+    <meta property="og:description" content="Shop authentic sneakers and streetwear online — the latest drops from the brands you love." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sneakerzone.in" />
+    
+    <meta property="og:site_name" content="Sneaker Zone" />
+    <meta property="og:locale" content="en_US" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sneaker Zone | Authentic Sneakers & Streetwear" />
+    <meta name="twitter:description" content="Shop authentic sneakers and streetwear online at Sneaker Zone." />
+    
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "OnlineStore",
+      "name": "Sneaker Zone",
+      "description": "Online store for authentic sneakers and streetwear from top brands",
+      "url": "https://sneakerzone.in",
+      "email": "vikashkumarbind76@gmail.com",
+      "sameAs": [
+        "https://instagram.com/sneakerzone_india"
+      ]
+    }
+    </script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
